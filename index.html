@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Principal</title>
+  <style>
+    body {
+      text-align: center; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: left; 
+    }
+    h1, h2, h3 {
+      text-align: center; 
+      width: 100%;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      margin-bottom: 30px;
+      max-width: 800px; 
+    }
+    p, ul {
+      max-width: 800px; 
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style-position: inside;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    .integrantes-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+      max-width: 1000px;
+    }
+    .integrante-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 150px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+    .integrante-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+    .integrante-card p {
+      margin: 0;
+      max-width: 100%;
+    }
+    .integrante-card .cargo {
+      font-size: 0.9em;
+      color: #666;
+      margin-top: 5px;
+    }
+    button {
+      padding: 15px 30px;
+      background-color: #4a90e2;
+      color: white;
+      border: none;
+      border-radius: 24px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.1s;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    button:hover {
+      background-color: #3a7bc8;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    button:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <h1>Site Principal</h1>
+
+  <h2>Texto sobre o sistema (Chatbot)</h2>
+  <p>O sistema consiste em um <strong>Chatbot de Perguntas e Respostas</strong> projetado para fornecer informações de forma rápida e eficiente. Ele opera com base em uma <strong>base de conhecimento interna</strong> que contém pares de perguntas e respostas pré-definidas.</p>
+
+  <h3>Funcionalidade Principal:</h3>
+  <p>O usuário interage com o chatbot digitando uma pergunta. O sistema, então, realiza uma <strong>análise de palavras-chave</strong> na mensagem recebida para buscar a resposta mais relevante em sua base de dados. Se uma correspondência for encontrada, a resposta é exibida imediatamente ao usuário. O fluxo de interação é contínuo, permitindo que o usuário faça novas perguntas em um <em>loop</em> de conversação.</p>
+
+  <h3>Manutenção e Atualização:</h3>
+  <p>A base de conhecimento do chatbot é mantida e atualizada manualmente. Um desenvolvedor pode abrir o arquivo de configuração do chatbot, localizar a estrutura de perguntas e respostas, adicionar ou modificar entradas e salvar o arquivo. Após um teste de navegação, a atualização se torna disponível para todos os usuários.</p>
+
+  <h2>Descrição do sistema (Chatbot)</h2>
+  <p>O sistema é um <strong>agente conversacional automatizado</strong> (chatbot) implementado em uma interface web simples. Seu objetivo é <strong>automatizar o suporte a informações</strong> e reduzir a necessidade de intervenção humana para consultas comuns.</p>
+
+  <h3>Arquitetura:</h3>
+  <ul>
+    <li><strong>Interface do Usuário (Frontend):</strong> Um simples <code>index.html</code> com estilos (<code>style.css</code>) e lógica de interação (<code>script.js</code>) para a janela de chat.</li>
+    <li><strong>Mecanismo de Resposta (Backend Lógico):</strong> Implementado no <code>script.js</code> (ou em um arquivo de dados associado), onde a lógica de correspondência de palavras-chave e recuperação de respostas é executada.</li>
+    <li><strong>Base de Conhecimento:</strong> Um conjunto estruturado de dados (provavelmente um array ou objeto JavaScript no <code>script.js</code> ou um arquivo JSON) que armazena as perguntas-chave e suas respostas correspondentes.</li>
+  </ul>
+
+  <h3>Benefícios:</h3>
+  <ul>
+    <li><strong>Disponibilidade 24/7:</strong> Fornece respostas a qualquer momento.</li>
+    <li><strong>Consistência:</strong> Garante que as respostas para perguntas frequentes sejam sempre as mesmas e precisas.</li>
+    <li><strong>Eficiência:</strong> Permite que os usuários obtenham informações sem esperar por um agente humano.</li>
+  </ul>
+  <p>O sistema é ideal para ambientes onde as consultas dos usuários são repetitivas e podem ser mapeadas para um conjunto finito de respostas.</p>
+
+  <img src="BPM1.jpg" alt="Fluxo de Interação do Usuário com Chatbot">
+  <img src="BPM2.jpg" alt="Atualização Manual de Perguntas no Chatbot">
+
+  <h2 style="margin-top: 40px;">Integrantes do Projeto</h2>
+  <div class="integrantes-container">
+    <div class="integrante-card">
+      <img src="WhatsApp Image 2025-11-27 at 18.31.20.jpeg" alt="Foto de Gabriel Da Silva Boas">
+      <p><strong>Gabriel Da Silva Boas RA 922114228</strong></p>
+      <p class="cargo">Analista de Documentação e Pesquisa</p>
+    </div>
+    <div class="integrante-card">
+      <img src="495832-PHVIN8-528-4.jpg" alt="Foto de João henrique pinheiro costa">
+      <p><strong>João henrique pinheiro costa RA 925106756</strong></p>
+      <p class="cargo">Desenvolvedor Backend I</p>
+    </div>
+    <div class="integrante-card">
+      <img src="495832-PHVIN8-528-2.jpg" alt="Foto de Diogo Farias do Santos">
+      <p><strong>Diogo Farias do Santos RA 921115932</strong></p>
+      <p class="cargo">Desenvolvedor Frontend I</p>
+    </div>
+    <div class="integrante-card">
+      <img src="495832-PHVIN8-528.jpg" alt="Foto de Bruno Gomes De Oliveira">
+      <p><strong>Bruno Gomes De Oliveira RA 925109244</strong></p>
+      <p class="cargo">Analista de Testes e Protocolo</p>
+    </div>
+    <div class="integrante-card">
+      <img src="495832-PHVIN8-528-5.jpg" alt="Foto de Orlando Lucas De Freitas Neto">
+      <p><strong>Orlando Lucas De Freitas Neto RA 924120164</strong></p>
+      <p class="cargo">Desenvolvedor Backend II</p>
+    </div>
+    <div class="integrante-card">
+      <img src="graphic_designer_man.jpg" alt="Foto de Axel Alvaro Capo Vedia">
+      <p><strong>Axel Alvaro Capo Vedia RA 322101123</strong></p>
+      <p class="cargo">Desenvolvedor Frontend II</p>
+    </div>
+  </div>
+  <button onclick="window.open('Chat-Bot/index.html', '_blank')">Abrir Chat-Bot</button>
+</body>
+</html>
